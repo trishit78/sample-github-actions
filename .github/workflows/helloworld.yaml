@@ -1,0 +1,16 @@
+name: "hello world workflow"
+
+# controls when the action will run.Triggers the workflow on push code to these branches
+on: 
+  push:
+    branches:
+      - master
+      - main
+      - production
+
+jobs: 
+  hello_world:                 # this is the job name
+    runs-on: ubuntu-latest                         #on which machine the code will run, basically os of the machine,the code is going to run
+    steps:
+      - name: "Print hello world"            #name of the step
+        run: echo "Hello World"             #output of the step

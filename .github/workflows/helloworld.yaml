@@ -15,4 +15,4 @@ jobs:
       - name: "Print hello world"            #name of the step
         run: echo "Hello World"             #output of the step
       - name: "Print todays date"
-        run: echo date
+        run:  date
